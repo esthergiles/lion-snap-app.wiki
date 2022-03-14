@@ -3,7 +3,7 @@
 # Team Name
 Lion-Snap-App
 # Team Poject
-UNA Snap App
-Check out our [About Page](https://github.com/esthergiles/lion-snap-app/wiki/About)
+<br>UNA Snap App</br>
+<br>Check out our [About Page](https://github.com/esthergiles/lion-snap-app/wiki/About)</br>
 
 
