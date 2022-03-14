@@ -1,1 +1,0 @@
-### Hours of Operation: Fall and Spring Semester: 7:30 PM to 1:30 AM
