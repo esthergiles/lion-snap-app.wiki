@@ -1,0 +1,1 @@
+To use the application, the user simply scans a QR code. From there they are taken to a website where they will authenticate themselves with their UNA portal credentials. Once authenticated, the user will fill out a form with the applicable information. Then when the user submits the form a confirmation ticket will be displayed, along with an ETA of the escorts arrival.
