@@ -1,4 +1,4 @@
-# Team Members:
+# Team Members
 **Esther Giles**
 <br>e-mail: egiles@una.edu</br>
 <br>github user: esthergiles</br>
