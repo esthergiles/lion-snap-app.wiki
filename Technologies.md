@@ -37,3 +37,15 @@ The app will utilize a SQL database for storage. Queries will be written in PHP 
 ## Hosting
 The app and database will both be hosted on Azure utilizing team members' free student credits. 
 Web app will be accessible [here. 🚀  ](https://lionsnapapp.azurewebsites.net/) 
+
+## Repository & Development Process
+This project code and information is located [here](https://github.com/esthergiles/lion-snap-app)on Github (more than likely that is how you are viewing this right now 👀...right?) 
+
+**Our development process when interacting with the repository will be as follows:**
+1. An issue card with necessary details will first be created and assigned to a team member.
+1. The team member will checkout a new branch associated with an issue card and make requested changes in their local enviroment. 
+1. That test code will then be pushed back to the repository where it will be reviewed and approved by another team member. 
+1. Once the code has been approved, it will be merged into the master branch and the testing branch and the corresponding issue closed.
+
+*During development, code will only be pushed to the main branch if it has been tested locally and verified first.*
+
