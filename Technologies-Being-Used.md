@@ -31,7 +31,7 @@ This app will use PHP to:
 * Encrypt data
 
 ## Storage
-The app will utilize a SQL database for storage. Queries will be written in PHP and the database will be located on Azure's cloud service.
+The app will utilize a database in SQL server for storage. Queries will be written in PHP and the database will be located on Azure's cloud service.
 ** TODO: Add table Schema **
 
 ## Hosting
