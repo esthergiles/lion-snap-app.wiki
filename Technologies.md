@@ -1,5 +1,6 @@
 ## Front End 
 The app will utilize HTML, CSS, and Bootstrap for front-end appearance.
+** TODO: Add Mockup **
 
 ## Server-side
 The app will utilize PHP as a server-side language to provide functionality and transmit data queries. 
@@ -31,6 +32,8 @@ This app will use PHP to:
 
 ## Storage
 The app will utilize a SQL database for storage. Queries will be written in PHP and the database will be located on Azure's cloud service.
+** TODO: Add table Schema **
 
 ## Hosting
 The app and database will both be hosted on Azure utilizing team members' free student credits.
+Web app will be accessible [here. 🚀  ](https://lionsnapapp.azurewebsites.net/) 
