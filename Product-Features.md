@@ -11,3 +11,4 @@
 | 8|Escort  |View all reservations      |Schedule pickups  |Could |? |To Be Started |
 | 9|Escort|View a specific reservation      |Reach out to student with changes |Could |? |To Be Started |
 | 10|Student|Scan a QR Code      |Make a reservation from the location I scanned |Should|4 |To Be Started |
+| 11|Student  |Edit Reservation Details      |I can change pickup time |Must|3 |To Be Started |
