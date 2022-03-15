@@ -35,5 +35,5 @@ The app will utilize a SQL database for storage. Queries will be written in PHP 
 ** TODO: Add table Schema **
 
 ## Hosting
-The app and database will both be hosted on Azure utilizing team members' free student credits.
+The app and database will both be hosted on Azure utilizing team members' free student credits. 
 Web app will be accessible [here. 🚀  ](https://lionsnapapp.azurewebsites.net/) 
