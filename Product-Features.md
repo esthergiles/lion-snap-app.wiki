@@ -2,7 +2,7 @@
 | ID| As A| I want to be able to...     | so that ...| Priority| Sprint    | Status     |
 | :---        |    :----   |    :----   |    :----   |    :----:   |     :----:   |          :---: |
 |1 |Student |Enter info into a form      |I can schedule an escort pickup |Must| 2 | To Be Started |
-|2 |Student  |Visit a URL|I can view the homepage |Must|1 |In Progress |
+|2 |Student  |Visit a URL|I can view the homepage |Must|1 |Completed |
 | 3|Student  |Enter reservation code      |I can view reservation information |Must|3 |To Be Started |
 | 4|Student  |Edit Reservation Details      |I can change pickup/dropoff destination |Must|3 |To Be Started |
 | 5|Student  |Edit Reservation Details      |I can change number of students being picked up |Must|3 |To Be Started |
