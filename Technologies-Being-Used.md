@@ -39,7 +39,7 @@ The app and database will both be hosted on Azure utilizing team members' free s
 Web app will be accessible [here. 🚀  ](https://lionsnapapp.azurewebsites.net/) 
 
 ## Repository & Development Process
-This project code and information is located [here](https://github.com/esthergiles/lion-snap-app). 👀  
+This project code and information is located [on the repository home page](https://github.com/esthergiles/lion-snap-app). 👀  
 
 **Our development process when interacting with the repository will be as follows:**
 1. An issue card with necessary details and test cases will first be created and assigned to a team member.
@@ -53,8 +53,8 @@ This project code and information is located [here](https://github.com/esthergil
 ## Tools
 * Github
 * Github Desktop
-* IDE (like Visual Studio Code, if you hate your life Vim, and if you have transcended us mere mortal coders a basic text editor)
+* IDE (like Visual Studio Code)
 * Azure for hosting
 * XAMP for creating a local web server for testing during development
 * PHPMyAdmin for creating a local Database to test queries during development
-* Undecided: Some kind of Testing software?
+* Undecided: If we need to use some other testing something?
