@@ -35,7 +35,7 @@ The app will utilize a database in SQL server for storage. Queries will be writt
 ** TODO: Add table Schema **
 
 ## Hosting
-The app and database will both be hosted on Azure utilizing team members' free student credits. 
+The app and database will both be hosted on Azure. 
 Web app will be accessible [here. 🚀  ](https://lionsnapapp.azurewebsites.net/) 
 
 ## Repository & Development Process
@@ -55,7 +55,7 @@ This project code and information is located [on the repository home page](https
 * Github
 * Github Desktop
 * IDE (like Visual Studio Code)
-* Azure for hosting
+* Azure
 * XAMP for creating a local web server for testing during development
 * PHPMyAdmin for creating a local Database to test queries during development
 * Undecided: If we need to use some other testing something?
