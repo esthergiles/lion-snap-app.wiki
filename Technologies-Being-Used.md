@@ -49,7 +49,7 @@ This project code and information is located [on the repository home page](https
 1. Once approved, merge the test branch with the master branch and close the testing branch and issue.
 1. Once the new code is in the master branch, Github workflow will deploy the code to Azure so that edits can be seen live. (This takes a few minutes)
 
-*Since our workflow automatically deploys to our live URL, during development, code will only be pushed to the main branch if it has been tested locally and verified first.*
+*Since our workflow automatically deploys to our live URL, during development, code should only be pushed to the main branch if it has been tested locally and verified first.*
 
 ## Tools
 * Github
