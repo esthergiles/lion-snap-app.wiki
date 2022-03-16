@@ -1,6 +1,5 @@
 ## Front End 
 The app will utilize HTML, CSS, and Bootstrap for front-end appearance.
-** TODO: Add Mockup **
 
 ## Server-side
 The app will utilize PHP as a server-side language to provide functionality and transmit data queries. 
