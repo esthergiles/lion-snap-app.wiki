@@ -41,12 +41,13 @@ Web app will be accessible [here. 🚀  ](https://lionsnapapp.azurewebsites.net/
 ## Repository & Development Process
 This project code and information is located [on the repository home page](https://github.com/esthergiles/lion-snap-app). 👀  
 
-**Our development process when interacting with the repository will be as follows:**
-1. An issue card with necessary details and test cases will first be created and assigned to a team member.
-1. The team member will checkout a new branch associated with an issue card and make requested changes in their local environment. 
-1. That test code will then be pushed back to the repository where it will be reviewed, tested, and approved by another team member. 
-1. Once the code has been approved, it will be merged into the master branch and the testing branch and the corresponding issue closed.
-1. Github workflow will deploy the code to Azure so that edits can be seen live on app.
+**Our development process:**
+1. Create an issue card with details and test cases about the feature and assigned a team member.
+1. Using a cloned up to date local repo...
+1. Check out a new branch associated with an issue card and make changes in the local environment. 
+1. Push the test code back to the repository so it can be reviewed, tested, and approved by another team member. 
+1. Once approved, merge the test branch with the master branch and close the testing branch and issue.
+1. Once the new code is in the master branch, Github workflow will deploy the code to Azure so that edits can be seen live on app.
 
 *Since our workflow automatically deploys to our live URL, during development, code will only be pushed to the main branch if it has been tested locally and verified first.*
 
