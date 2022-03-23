@@ -35,7 +35,7 @@ The app will utilize a database in SQL server for storage. Queries will be writt
 
 ## Hosting
 The app and database will both be hosted on Azure. 
-Web app will be accessible [here. 🚀  ](https://lionsnapapp.azurewebsites.net/) 
+Web app will be accessible [here. 🚀  ](http://lionsnap.azurewebsites.net/) 
 
 ## Repository & Development Process
 This project code and information is located [on the repository home page](https://github.com/esthergiles/lion-snap-app). 👀  
