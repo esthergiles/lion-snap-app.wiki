@@ -77,7 +77,8 @@ Closes the database connection. Not doing so can overload the database and then 
 
 ### CI/CD Build and Deployment Process
 * To learn a little more about continuous integration and continuous delivery we opted to try out Github Actions and workflows.
-* We set up a workflow in [master_lionsnap.yml](https://github.com/esthergiles/lion-snap-app/blob/master/.github/workflows/master_lionsnap.yml) to deploy merged pull requests to the master branch to production. The action work on specifies the trigger for the workflow.
+* Each GitHub Actions workflow is triggered when a specified event occurs in the repository.
+* We set up a workflow in [master_lionsnap.yml](https://github.com/esthergiles/lion-snap-app/blob/master/.github/workflows/master_lionsnap.yml) to deploy merged pull requests to the master branch to production.
 ```
 on:
   push:
@@ -93,6 +94,17 @@ on:
         uses: andstor/file-existence-action@v1
         with:
           files: 'composer.json'
+```
+* deploy specifies where to
+```
+      - name: 'Deploy to Azure Web App'
+        uses: azure/webapps-deploy@v2
+        id: deploy-to-webapp
+        with:
+          app-name: 'lionsnap'
+          slot-name: 'Production'
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_A521A05C636E4D5586A40F83CBBB9B38 }}
+          package: .
 ```
 ### Next Up
 1. Continue working on the insert command.
