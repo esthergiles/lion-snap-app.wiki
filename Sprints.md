@@ -3,6 +3,12 @@ A sprint is a short, time-boxed period when a scrum team works to complete a set
 ## TEAM SPRINT REVIEW (PRODUCT DEMO)
 * Infrastructure (Esther)
 * index.php sent over print.php
+```        <form action="print.php" method="post">
+        Enter your name: 
+        <input type="text" name="name"/>
+        <input type="submit" name="SubmitButton"/>
+        </form> 
+```
 * print.php (where it is storing the post data)
 * Connecting to the DB
 * Print from DB
