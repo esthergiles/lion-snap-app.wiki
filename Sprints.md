@@ -21,7 +21,7 @@ This is what the user will interact with to submit reservations. <br>Right now, 
         </form> 
 ```
 Form action goes to the file location, to the 'print.php' file by using the superglobal POST method. Form data is then entered under the variable "name" and submitted while passing on the data values to print.php in sessions. <br> <br>
-2.** Connecting the HTML to PHP**
+2.**Connecting the HTML to PHP**
 ```
 $new_name = $_POST['name'];
 ```
