@@ -13,19 +13,39 @@ A sprint is a short, time-boxed period when a scrum team works to complete a set
 This is what the user will interact with to submit reservations. <br>Right now, this is just a basic one field form focusing on getting the data to go full circle. <br>We will add more features in the next sprint.
 
 1.  [index.php](https://github.com/esthergiles/lion-snap-app/blob/master/index.php)
-```        <form action="print.php" method="post">
+```  
+<form action="print.php" method="post">
         Enter your name: 
         <input type="text" name="name"/>
         <input type="submit" name="SubmitButton"/>
         </form> 
 ```
-2. Samantha also put work into laying the groundwork for our actual interface. <br>The code for this has not been merged with master branch, but it can be found in the [5-form-input branch](https://github.com/esthergiles/lion-snap-app/tree/5-form-input).
+Form action goes to the file location, to the 'print.php' file by using the superglobal POST method. Form data is then entered under the variable "name" and submitted while passing on the data values to print.php in sessions. <br> <br>
+2. Connecting the HTML to PHP
+```
+$new_name = $_POST['name'];
+```
+Calling the superglobal 'name' data in sessions and setting it equal to a local variable in print.php. <br><br>
+3. Samantha also put work into laying the groundwork for our actual interface. <br>The code for this has not been merged with master branch, but it can be found in the [5-form-input branch](https://github.com/esthergiles/lion-snap-app/tree/5-form-input).
 <br>![](https://media.discordapp.net/attachments/953075315645755414/956957053233004664/379EA83A-BFAE-411F-B849-A647A3E9007E.jpeg?width=351&height=468)
 ![](https://media.discordapp.net/attachments/953075315645755414/956957099215183872/998D8747-6207-4358-890C-FA37A259F505.jpeg?width=351&height=468)
 
 ### Back-End Infrastructure
 1. **Connecting to the DB**
+```
+mysqli_real_connect($conn, $host, $username, $password, $db_name, 3306, NULL, MYSQLI_CLIENT_SSL);
+```
+Establishing the database connection. <br> <br>
 2. **Print from DB**
+```
+printf("Names Entered: \n");
+$res = mysqli_query($conn, 'SELECT * FROM Test2 ');
+while ($row = mysqli_fetch_assoc($res))
+{
+    echo $row['EnteredName']. "<br>";
+}
+```
+Selects database Test2 query of everything by using the '*'. Then prints out the 'EnteredName' variable in the database and displays it. <br> <br>
 3. **Insert into DB** _(Not working yet)_ <br>[index.php](https://github.com/esthergiles/lion-snap-app/blob/master/index.php)
 <br> _We have been able to insert hardcoded data into the database from the PHP file and then read it back to the screen. The data has been persistent so we know it is being recorded. We are having issues grabbing input from the user and passing it to the database._
 <br> This snippet of code would be used to take the input from the user in index.php and send it to the database. 
@@ -43,7 +63,12 @@ printf("Insert: Affected %d rows\n", mysqli_stmt_affected_rows($stmt));
 mysqli_stmt_close($stmt);
 }
 ```
-4. Back-End components? Maybe that's the word for it? I dunno...the servers we are running everything on.
+4. Closing Database Connection
+```
+mysqli_close($conn);
+```
+Closes the database connection. Not doing so can overload the database and then crash the program. <br> <br>
+5. Back-End components? Maybe that's the word for it? I dunno...the servers we are running everything on.
 ![components](https://user-images.githubusercontent.com/47467263/160168533-7a0a94ee-321b-4568-8b7f-458dc223a488.JPG)
     * **Lionsnapp App Service Plan:** This is the container in which the web application runs ie the server to which it deploys.<br> Our app is running on a Linux machine, with 1 VM, and set at the smallest scale possible. The App Service Plan can hold multiple apps.
     * **Lionsnapp App Service:** This is the actual web application. When the app runs, it runs on all the VM instances configured in the App Service plan
@@ -54,3 +79,10 @@ mysqli_stmt_close($stmt);
 1. Create VM in azure on the same Virtual Network as the server and database to query the database and create tables.<br>We have been using PHP through our application to create tables right now because in order to communicate with the database you have to be on the same virtual network. This is janky, and we need a better option.
 1. Create a test deployment container.
 1. Incorporate the UI code into the master branch.
+
+
+
+
+
+
+
