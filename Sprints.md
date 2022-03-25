@@ -70,14 +70,34 @@ mysqli_close($conn);
 Closes the database connection. Not doing so can overload the database and then crash the program. <br> <br>
 5. **Back-End components?** Maybe that's the word for it? I dunno...the servers we are running everything on.
 ![components](https://user-images.githubusercontent.com/47467263/160168533-7a0a94ee-321b-4568-8b7f-458dc223a488.JPG)
-    * **Lionsnapp App Service Plan:** This is the container in which the web application runs ie the server to which it deploys.<br> Our app is running on a Linux machine, with 1 VM, and set at the smallest scale possible. The App Service Plan can hold multiple apps.
-    * **Lionsnapp App Service:** This is the actual web application. When the app runs, it runs on all the VM instances configured in the App Service plan
-    * **Lionsnap-server:** This is the MySQL flexible server that is used to communicate with our database. This server can communicate with multiple databases. <br> We opted for a flexible server because we would not need a lot of computing resources.
-    * **LionSnap-VNet:** This is the Virtual Network that all our prior services use to securely communicate with each other. This allows are application to access our database.
+* **Lionsnapp App Service Plan:** This is the container in which the web application runs.<br> Our app is running on a Linux machine, with 1 VM, and set at the smallest scale possible. The App Service Plan can hold multiple apps.
+* **Lionsnapp App Service:** This is the actual web application. When the app runs, it runs on all the VM instances configured in the App Service plan
+* **Lionsnap-server:** This is the MySQL flexible server that is used to communicate with our database. This server can communicate with multiple databases.
+* **LionSnap-VNet:** This is the Virtual Network that all our these services use to securely communicate with each other. This allows our application to access our database.
+
+### CI/CD Build and Deployment Process
+* To learn a little more about continuous integration and continuous delivery we opted to try out Github Actions and workflows.
+* We set up a workflow in [master_lionsnap.yml](https://github.com/esthergiles/lion-snap-app/blob/master/.github/workflows/master_lionsnap.yml) to deploy merged pull requests to the master branch to production. The action work on specifies the trigger for the workflow.
+```
+on:
+  push:
+    branches:
+      - master
+```
+* There are 2 jobs, build and deploy.
+* Each of these jobs specifies a list of steps to follow to automate the build and deployment.
+* For instance, build has a step for checking if the composer exists.
+```
+      - name: Check if composer.json exists
+        id: check_files
+        uses: andstor/file-existence-action@v1
+        with:
+          files: 'composer.json'
+```
 ### Next Up
-1. Continue working on the CRUD operations.
+1. Continue working on the insert command.
 1. Create VM in azure on the same Virtual Network as the server and database to query the database and create tables.<br>We have been using PHP through our application to create tables right now because in order to communicate with the database you have to be on the same virtual network. This is janky, and we need a better option.
-1. Create a test deployment container.
+1. Create a test deployment container and workflow.
 1. Incorporate the UI code into the master branch.
 
 
