@@ -15,7 +15,7 @@ A sprint is a short, time-boxed period when a scrum team works to complete a set
 This is what the user will interact with to submit reservations. <br>Right now, this is just a basic one field form focusing on getting the data to go full circle. <br>We will add more features in the next sprint.
 
 1.  [index.php](https://github.com/esthergiles/lion-snap-app/blob/master/index.php)
-```  
+```html  
 <form action="print.php" method="post">
         Enter your name: 
         <input type="text" name="name"/>
@@ -24,7 +24,7 @@ This is what the user will interact with to submit reservations. <br>Right now, 
 ```
 Form action goes to the file location, to the 'print.php' file by using the superglobal POST method. Form data is then entered under the variable "name" and submitted while passing on the data values to print.php in sessions. <br> <br>
 2. **Connecting the HTML to PHP**
-```
+```php
 $new_name = $_POST['name'];
 ```
 Calling the superglobal 'name' data in sessions and setting it equal to a local variable in print.php. <br><br>
