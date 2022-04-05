@@ -30,12 +30,15 @@ This app will use PHP to:
 * Encrypt data
 
 ## Storage
-The app will utilize a database in SQL server for storage. Queries will be written in PHP and the database will be located on Azure's cloud service.
+The app will utilize a ClearDB MySQL database on Heroku for storage. Queries will be written in PHP and the database will be located on ~~Azure's cloud service~~ ClearDB.
 ** TODO: Add table Schema **
 
 ## Hosting
-The app and database will both be hosted on Azure. 
-Web app will be accessible [here. 🚀  ](http://lionsnap.azurewebsites.net/) 
+The app and database will both be hosted on ~~Azure~~ Heroku.
+
+_Note: We switched to Heroku midway due to a lack of free credits on Azure. Heroku was a lot simpler and way less of a headache to setup._
+
+Web app accessible [here. 🚀  ](https://lionsnap.herokuapp.com/index.php) 
 
 ## Repository & Development Process
 This project code and information is located [on the repository home page](https://github.com/esthergiles/lion-snap-app). 👀  
@@ -46,7 +49,7 @@ This project code and information is located [on the repository home page](https
 1. Check out a new branch associated with an issue card and make changes in the local environment. 
 1. Push the test code back to the repository so it can be reviewed, tested, and approved by another team member. 
 1. Once approved, merge the test branch with the master branch and close the testing branch and issue.
-1. Once the new code is in the master branch, Github workflow will deploy the code to Azure so that edits can be seen live. (This takes a few minutes)
+1. Once the new code is in the master branch, ~~Github workflow will deploy the code to Azure~~ Heroku automatic deployments will build the code so that edits can be seen live. (This takes a minute or two)
 
 *Since our workflow automatically deploys to our live URL, during development, code should only be pushed to the main branch if it has been tested locally and verified first.*
 
@@ -54,7 +57,8 @@ This project code and information is located [on the repository home page](https
 * Github
 * Github Desktop
 * IDE (like Visual Studio Code)
-* Azure
+* ~~Azure~~ Heroku
+* ClearDB MySQL
 * XAMP for creating a local web server for testing during development
 * PHPMyAdmin for creating a local Database to test queries during development
 * Undecided: If we need to use some other testing something?
