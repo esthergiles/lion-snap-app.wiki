@@ -1,3 +1,5 @@
+_**EDIT: After this sprint, we ran out of free Azure credits and decided to merge our app over to Heroku. We are now using ClearDB for storage and Heroku for hosting. Heroku's automatic deployment is used for CD. We learned a lot from this sprint!**_ 😬
+
 A sprint is a short, time-boxed period when a scrum team works to complete a set amount of work. Sprints are at the very heart of scrum and agile methodologies, and getting sprints right will help your agile team ship better software with fewer headaches.  
 
 ## TEAM SPRINT REVIEW (PRODUCT DEMO)
