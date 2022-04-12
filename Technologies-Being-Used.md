@@ -50,6 +50,7 @@ This project code and information is located [on the repository home page](https
 1. Push the test code back to the repository so it can be reviewed, tested, and approved by another team member. 
 1. Once approved, merge the test branch with the master branch and close the testing branch and issue.
 1. Once the new code is in the master branch, ~~Github workflow will deploy the code to Azure~~ Heroku automatic deployments will build the code so that edits can be seen live. (This takes a minute or two)
+1. Check out this video on how we used [Heroku Pipelines for CI/CD.](https://www.loom.com/share/a69c8e875ce64f1f8321d1c00428c479)
 
 *Since our workflow automatically deploys to our live URL, during development, code should only be pushed to the main branch if it has been tested locally and verified first.*
 
