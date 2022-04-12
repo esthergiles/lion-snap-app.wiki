@@ -55,10 +55,10 @@ This project code and information is located [on the repository home page](https
 *Since our workflow automatically deploys to our live URL, during development, code should only be pushed to the main branch if it has been tested locally and verified first.*
 
 ## Tools
-* Github
-* Github Desktop
+* [Github](https://www.github.com/)
+* [Github Desktop](https://desktop.github.com/)
 * IDE (like Visual Studio Code)
-* ~~Azure~~ Heroku
+* ~~Azure~~ [Heroku](https://www.heroku.com/)
 * ClearDB MySQL
 * XAMP for creating a local web server for testing during development
 * PHPMyAdmin for creating a local Database to test queries during development
