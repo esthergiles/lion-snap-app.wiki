@@ -1,9 +1,9 @@
 
 | ID| As A| I want to be able to...     | so that ...| Priority| Sprint    | Status     |
 | :---        |    :----   |    :----   |    :----   |    :----:   |     :----:   |          :---: |
-|1 |Student |Enter info into a form      |I can schedule an escort pickup |Must| 2 | [To Be Started](https://github.com/esthergiles/lion-snap-app/issues/8) |
+|1 |Student |Enter info into a form      |I can schedule an escort pickup |Must| 2 | [Complete, Pending UI Improvements](https://github.com/esthergiles/lion-snap-app/issues/8) |
 |2 |Student  |Visit a URL|I can view the homepage |Must|1 |[Completed](https://github.com/esthergiles/lion-snap-app/issues/3)|
-| 3|Student  |Enter reservation code      |I can view reservation information |Must|3 |[To Be Started](https://github.com/esthergiles/lion-snap-app/issues/15) | 
+| 3|Student  |Enter Email      |I can view reservation information |Must|3 |[Complete, Pending UI Improvements](https://github.com/esthergiles/lion-snap-app/issues/15) | 
 | 4|Student  |Edit Reservation Details      |I can change pickup/dropoff destination |Must|3 |[To Be Started](https://github.com/esthergiles/lion-snap-app/issues/16) |
 | 5|Student  |Edit Reservation Details      |I can change number of students being picked up |Must|3 |[To Be Started](https://github.com/esthergiles/lion-snap-app/issues/16) |
 | 6|Student  |Edit Reservation Details      |I can cancel reservation request |Should|4 |[To Be Started](https://github.com/esthergiles/lion-snap-app/issues/17) |
