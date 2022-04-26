@@ -10,5 +10,5 @@
 | 7|Student  |Visit a login screen      |I can log into my account for the app |Could |3 |[Form UI Built, Pending Functionality](https://github.com/esthergiles/lion-snap-app/issues/11) |
 | 8|Escort  |View all reservations      |Schedule pickups  |Could |3 |[To Be Started](https://github.com/esthergiles/lion-snap-app/issues/15) |
 | 9|Escort|View a specific reservation      |Reach out to student with changes |Could |3 |[To Be Started](https://github.com/esthergiles/lion-snap-app/issues/12) |
-| 10|Student|Scan a QR Code      |Make a reservation from the location I scanned |Should|3 |[To Be Started](https://github.com/esthergiles/lion-snap-app/issues/10) |
+| 10|Student|Scan a QR Code      |Make a reservation from the location I scanned |Should|2 |[Completed](https://github.com/esthergiles/lion-snap-app/issues/10) |
 | 11|Student  |Edit Reservation Details      |I can change pickup time |Must|2 |[Complete](https://github.com/esthergiles/lion-snap-app/issues/16) |
