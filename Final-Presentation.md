@@ -1,4 +1,4 @@
-# Meet the Team
+# [Meet the Team](https://github.com/esthergiles/lion-snap-app/wiki/Meet-The-Team)
 # Why behind the product
 * Safety on campus
 * International students
