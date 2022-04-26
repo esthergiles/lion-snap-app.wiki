@@ -25,7 +25,7 @@
 +++ Show the data in the DB
 From here the Student could manage their reservation.
 # Under the Hood
-![image](https://user-images.githubusercontent.com/89217674/165383599-a2bd73c4-6809-4992-a396-405605a1d79c.png)
+![image](https://user-images.githubusercontent.com/89217674/165384741-645194cb-0615-4d86-94a1-eeed4ef1b1b2.png)
 
 The code for this view all requests function is located on [manage.php](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/manage.php#L61-L68)
 * Notice the form action is sending the data with id email to [display_requests.php](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L1-L8) via a POST.
