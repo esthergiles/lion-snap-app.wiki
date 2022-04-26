@@ -15,6 +15,7 @@
 
 # Our Application
 ## [Demo working prototype](https://lionsnap.herokuapp.com/) (walk through a scenario)
+
 ## Where is everything deployed?
 1. Both the front end and the ClearDB database are on Heroku.
 ## Functionality
@@ -33,10 +34,10 @@ The code for this view all requests function is located on [manage.php](https://
     * [update.php](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L109-L110)
     * [delete.php](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L109-L110)
 # Repository
-## Wiki pages
-## Issue Cards
-## Pull Requests
-## Project Board
-## Sprint 3
-## Our Dev Process
-## Other Stories and Adversities
+## [Wiki pages](https://github.com/esthergiles/lion-snap-app/wiki)
+## [Issue Cards](https://github.com/esthergiles/lion-snap-app/issues)
+## [Pull Requests](https://github.com/esthergiles/lion-snap-app/pulls)
+## [Project Board](https://github.com/esthergiles/lion-snap-app/projects/1)
+## [Sprint 3](https://github.com/esthergiles/lion-snap-app/wiki/Sprint-3:-The-Future)
+## [Our Dev Process](https://github.com/esthergiles/lion-snap-app/wiki/Technologies-Being-Used#repository--development-process)
+## [Other Stories and Adversities](https://github.com/esthergiles/lion-snap-app/wiki/Other-Stores-&-Adversities)
