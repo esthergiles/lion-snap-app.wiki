@@ -16,3 +16,6 @@ The code for this view all requests function is located on [manage.php](https://
 * To display the results to the screen:
     * First, a [table and header](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L81-L93) are printed using HTML
     * Then a [php while loop](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L94-L118) is used to cycle through the $results variable and print data.
+* Notice the [edit and delete icons](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L109-L110) are actually anchor tags that pass the id of the table row into the URL string to
+    * [update.php](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L109-L110)
+    * [delete.php](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L109-L110)
