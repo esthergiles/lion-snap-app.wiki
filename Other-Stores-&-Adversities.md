@@ -21,5 +21,11 @@ For a good portion of our project, we utilized Heroku pipelines integrated with 
 On April 12th, GitHub uncovered signs that a malicious party had stolen OAuth user tokens. Heroku utilized OAuth tokens to provide a bridge to send code directly from Github to Heroku. This hack forced Heroku to revoke all tokens and sever the connection from Heroku applications and Github repositories in an attempt to stop hackers from accessing private repo data.
 This directly impacted our teams ability to create review apps and utilize Heroku's pipeline for CI/CD.
 ### Our work around
-We chose to use Heroku CLI and Git to push changes to our application. This required a bit of wiggling and copying code 
+We chose to use Heroku CLI and Git to push changes to our application. This required a bit of wiggling and copying code.
+1. Clone the repo from Heroku to your local device. Make edits and push code up to Heroku using Git.
+1. Review the staging app then promote to production.
+1. Copy and replace files in github directory
+1. Push code to repo, create pull request, review, approve, merge
+
 # Azure Deployment
+We started off our project utilizing Azure as our deployment option. We did in Heroku in under an hour what we spent a week trying to replicate in Azure. I even read (most of) a book on Azure app development. Our overall review: Azure is better for larger businesses needing flexible services with the capital to back their decisions. Even though we received $250 free student credits, we quickly ran through that. Luckily, we ran into this problem with enough time to pivot, but our suggestion is to keep it FREE when possible. Azure has a steeper learning curve and requires some networking skills.
