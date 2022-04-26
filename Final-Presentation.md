@@ -11,5 +11,8 @@ From here the Student could manage their reservation.
 # Under the Hood
 The code for this view all requests function is located on [manage.php](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/manage.php#L61-L68)
 * Notice the form action is sending the data with id email to [display_requests.php](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L1-L8) via a POST.
-* The data is assigned to a variable named [$search and used to perform a sql query](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L5-L6){target="_blank"} .
+* The data is assigned to a variable named [$search and used to perform a sql query](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L5-L6) .
 * The query data is then stored in a variable [$result](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L7).
+* To display the results to the screen:
+    * First, a [table and header](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L81-L93) are printed using HTML
+    * Then a [php while loop](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L94-L118) is used to cycle through the $results variable and print data.
