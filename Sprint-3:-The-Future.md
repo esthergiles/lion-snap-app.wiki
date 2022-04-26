@@ -7,3 +7,4 @@
 # Known issues
 1. Users cannot enter special characters into the form fields that might interrupt the sql query like ' or  ". 
     1. A possible solution would be to implement the location data as drop down lists
+1. We left out the option to schedule at a particular time! 
