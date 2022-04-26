@@ -1,0 +1,15 @@
+# Meet the Team
+# Why behind the product
+# Our Application
+## Demo working prototype (walk through a scenario)
+## Where is everything deployed?
+1. Both the front end and the ClearDB database are on Heroku.
+## Functionality
+**As a ** Student I **Enter email address ** To view my reservations.
++++ Show the data in the DB
+From here the Student could manage their reservation.
+# Under the Hood
+The code for this view all requests function is located on [manage.php](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/manage.php#L61-L68)
+* Notice the form action is sending the data with id email to [display_requests.php](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L1-L8) via a POST.
+* The data is assigned to a variable named [$search and used to perform a sql query](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L5-L6){target="_blank"} .
+* The query data is then stored in a variable [$result](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L7).
