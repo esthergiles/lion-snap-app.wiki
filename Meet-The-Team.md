@@ -1,11 +1,18 @@
 # Team Members
-**Esther Giles**
-<br>e-mail: egiles@una.edu</br>
-<br>github user: esthergiles</br>
-<br>**Samantha Thorne**</br>
-<br>e-mail: sthorne@una.edu</br>
-<br>github user: srthorne</br>
+## Esther Giles
+* e-mail: egiles@una.edu
+* github user: esthergiles
+* Major: IT 
+* Minor: CS 
+* Concentration: HCI/UX
+* Pursuing a career in software development. 
 
+## Samantha Thorne
+* e-mail: sthorne@una.edu
+* github user: srthorne
+* Major: IT 
+* Concentration: Cyber Security
+* Plans for after gradution, starting at [Adtran](https://www.adtran.com/)
 # Team Schedule
 ### Samantha
 * MW – After 1:30pm
