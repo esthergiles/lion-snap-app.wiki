@@ -1,12 +1,14 @@
 # [Meet the Team](https://github.com/esthergiles/lion-snap-app/wiki/Meet-The-Team)
 # Why behind the product
-* Safety on campus
-* International students
-* Scheduling a future request in case of no service or in a public space like the library or class.
-* Weather
-* Escort Safety > user would be logged in with their UNA portal.
+* What is SNAP?
+* Why did we want to build an online resource?
+    * Safety on campus
+    * International students
+    * Scheduling a future request in case of no service or in a public space like the library or class.
+    * Weather
+    * Escort Safety > user would be logged in with their UNA portal.
 # Our Application
-## Demo working prototype (walk through a scenario)
+## [Demo working prototype](https://lionsnap.herokuapp.com/) (walk through a scenario)
 ## Where is everything deployed?
 1. Both the front end and the ClearDB database are on Heroku.
 ## Functionality
