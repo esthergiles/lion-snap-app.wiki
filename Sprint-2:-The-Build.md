@@ -1,6 +1,7 @@
 # Overview
-Sprint 1 was all about setting the foundation, figuring out deployment and what processes/technology we would use. Having these decisions settled made Sprint 2, where we did the actual building, run a lot smoother.
+Sprint 1 was all about setting the foundation, figuring out deployment options and what processes/technology we would use. Having these decisions settled made Sprint 2, where we did the actual building, run a lot smoother.
 ## Tasks accomplished in Sprint 2
+1. Implementing a CI/CD workflow.
 1. Finalized functionality of the ["Must" features](https://github.com/esthergiles/lion-snap-app/wiki/Product-Features).
     1. Create, Read, Update, Delete
 1. Finalized the User Interface, made it prettier.
