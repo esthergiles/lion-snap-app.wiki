@@ -1,5 +1,10 @@
 # Meet the Team
 # Why behind the product
+* Safety on campus
+* International students
+* Scheduling a future request in case of no service or in a public space like the library or class.
+* Weather
+* Escort Safety > user would be logged in with their UNA portal.
 # Our Application
 ## Demo working prototype (walk through a scenario)
 ## Where is everything deployed?
@@ -19,3 +24,10 @@ The code for this view all requests function is located on [manage.php](https://
 * Notice the [edit and delete icons](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L109-L110) are actually anchor tags that pass the id of the table row into the URL string to
     * [update.php](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L109-L110)
     * [delete.php](https://github.com/esthergiles/lion-snap-app/blob/5c5a00177191adad4d9641038cdba3851d95c7bf/display_requests.php#L109-L110)
+# Repository
+## Wiki pages
+## Issue Cards
+## Pull Requests
+## Project Board
+## Sprint 3
+## Other Stories and Adversities
