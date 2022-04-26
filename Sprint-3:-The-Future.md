@@ -1,6 +1,6 @@
 # Future Enhancements
 1. A escort dashboard where staff had log in and manage/view requests
-1. Login functionality: Authenticating the user
+1. Login functionality: Authenticating the user & populating user data in form
 1. Create Account functionality: users should be able to register a new account with the system
 1. Multiple language options
 1. Log out option along top bar
