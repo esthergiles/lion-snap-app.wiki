@@ -7,6 +7,12 @@
     * Scheduling a future request in case of no service or in a public space like the library or class.
     * Weather
     * Escort Safety > user would be logged in with their UNA portal.
+# Current System:
+![image](https://user-images.githubusercontent.com/89217674/165360304-5b28ab66-de70-4c12-acec-42c525e983fd.png)
+# Our Application:
+![image](https://user-images.githubusercontent.com/89217674/165360701-de65fcf6-16cf-4d26-a247-af60928d3bfb.png)
+
+
 # Our Application
 ## [Demo working prototype](https://lionsnap.herokuapp.com/) (walk through a scenario)
 ## Where is everything deployed?
