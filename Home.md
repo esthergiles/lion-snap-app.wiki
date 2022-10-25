@@ -2,8 +2,8 @@
 [Repo Home Page](https://github.com/esthergiles/lion-snap-app)
 # Team Name
 Lion-Snap-App
-# Team Poject
-<br>We are developing an application for UNA's Student Nighttime Auxillery Patrol (otherwise known as SNAP). This app will help students schedule safe transportation to and from areas on campus.</br>
+# Team Project
+<br>We are developing an application for UNA's Student Nighttime Auxiliary Patrol (otherwise known as SNAP). This app will help students schedule safe transportation to and from areas on campus.</br>
 <br>Check out our [About Page](https://github.com/esthergiles/lion-snap-app/wiki/About) for more details.</br>
 
 
