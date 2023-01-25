@@ -5,4 +5,4 @@ Sprint 1 was all about setting the foundation, figuring out deployment options a
     1. Create, Read, Update, Delete
 1. Finalized the User Interface, made it prettier.
 1. Implemented a CI/CD workflow by way of Heroku Pipeline's integration with Github.
-1. Encountered a Heroku hack & finalized a workaround for distributing code to Heroku. See [Other Stories & Adversities](https://github.com/esthergiles/lion-snap-app/wiki/Other-Stores-&-Adversities-Faced) wiki page for a full run down.
+1. Encountered a Heroku hack & finalized a workaround for distributing code to Heroku. See [Other Stories & Adversities](https://github.com/esthergiles/lion-snap-app/wiki/Other-Stories-&-Adversities) wiki page for a full run down.
